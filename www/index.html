@@ -6,6 +6,10 @@
     <meta name="theme-color" content="#FFF9FD">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Sizely – Know Your Size. Shop Smarter.</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Sizely">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap"
         rel="stylesheet">
     <style>
@@ -1723,6 +1727,22 @@
             font-size: 14px;
             z-index: 30;
             display: none
+        }
+
+        body.app header .wrap,
+        body.app nav {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        body.app nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        body.app nav .logo {
+            margin-right: auto !important;
         }
     </style>
 </head>

@@ -1,5 +1,9 @@
 {
   "appId": "com.sizely.app",
   "appName": "Sizely",
-  "webDir": "www"
+  "webDir": "www",
+  "server": {
+    "url": "https://sizely-wheat.vercel.app",
+    "cleartext": true
+  }
 }
