@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <clipPath id="squircle">
+      <rect width="1024" height="1024" rx="224" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    
+    <rect width="1024" height="1024" fill="#7A4D9F" />
+
+    
+    <circle cx="860" cy="180" r="240" fill="#48236B" opacity="0.45" />
+    <circle cx="170" cy="860" r="210" fill="#FFB6E1" opacity="0.22" />
+
+    
+    <rect x="132" y="132" width="760" height="760" rx="176" fill="#FCE8F5" />
+
+    
+    <path d="M265 245l14 32 32 14-32 14-14 32-14-32-32-14 32-14z" fill="#FFB6E1" />
+
+    
+    <text x="485" y="690" text-anchor="middle" font-family="&#39;Plus Jakarta Sans&#39;, &#39;Poppins&#39;, -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="520" fill="#48236B" letter-spacing="-20">S</text>
+
+    
+    <path d="M665 628c0-46.4 37.6-84 84-84s84 37.6 84 84-37.6 84-84 84h-84v-84z" fill="#FFB6E1" />
+  </g>
+</svg>
