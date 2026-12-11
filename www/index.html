@@ -1729,20 +1729,39 @@
             display: none
         }
 
-        body.app header .wrap,
-        body.app nav {
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        body.app header {
+            left: 0;
+            right: 0;
+            width: 100vw;
+        }
+
+        body.app header .wrap {
             width: 100%;
             max-width: 100%;
+            padding: 0 16px;
         }
 
         body.app nav {
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            width: 100%;
+            gap: 8px;
         }
 
         body.app nav .logo {
             margin-right: auto !important;
+            flex-shrink: 0;
+        }
+
+        body.app nav .ic,
+        body.app nav .btn {
+            flex-shrink: 0;
         }
     </style>
 </head>
