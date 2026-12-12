@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Download Sizely</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: #FFF9FD;
+            color: #48236B;
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .card {
+            background: #FCE8F5;
+            border: 2px solid #FFB6E1;
+            border-radius: 32px;
+            padding: 32px 24px;
+            max-width: 400px;
+            width: 100%;
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 32px;
+            letter-spacing: -.04em;
+        }
+
+        p {
+            color: #7A4D9F;
+            margin: 0 0 22px;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .btn {
+            display: block;
+            background: #7A4D9F;
+            color: #fff;
+            text-decoration: none;
+            font-weight: 800;
+            padding: 14px 20px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .btn.alt {
+            background: #FFB6E1;
+            color: #48236B;
+        }
+
+        .box {
+            background: #fff;
+            border-radius: 18px;
+            padding: 14px;
+            font-size: 13.5px;
+            text-align: left;
+            color: #48236B;
+            margin-top: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>sizely<span
+                style="display:inline-block;width:10px;height:10px;background:#FFB6E1;border-radius:50% 50% 50% 0;margin-left:4px"></span>
+        </h1>
+        <p id="msg">Detecting your device...</p>
+        <a id="andBtn" class="btn"
+            href="https://github.com/NicholasSameh/Sizely/releases/latest/download/app-debug.apk">Download for Android
+            (.APK)</a>
+        <a id="iosBtn" class="btn alt" href="/">Open App (iPhone / Desktop)</a>
+        <div id="iosTip" class="box" style="display:none">
+            <b>Install on iPhone:</b><br>
+            1. Tap <b>Open App</b> above in <b>Safari</b>.<br>
+            2. Tap the <b>Share</b> button (square with arrow).<br>
+            3. Scroll down and tap <b>Add to Home Screen</b>.
+        </div>
+    </div>
+    <script>
+        const ua = navigator.userAgent || "";
+        const apkUrl = "https://github.com/NicholasSameh/Sizely/releases/latest/download/app-debug.apk";
+        if (/android/i.test(ua)) {
+            document.getElementById("msg").textContent = "Android detected! Starting your APK download...";
+            window.location.href = apkUrl;
+        } else if (/iPad|iPhone|iPod/.test(ua)) {
+            document.getElementById("msg").textContent = "iPhone detected! Follow these 3 quick steps:";
+            document.getElementById("iosTip").style.display = "block";
+        } else {
+            document.getElementById("msg").textContent = "Choose your device below:";
+        }
+    </script>
+</body>
+
+</html>
